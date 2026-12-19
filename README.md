@@ -16,4 +16,4 @@ Alapból a „Küldés” gomb a látogató levelezőprogramját nyitja meg egy 
 Ha az ajánlatkérések közvetlenül e-mailben érkezzenek, hozz létre egy ingyenes űrlapot a formspree.io oldalon, és a kapott címet (`https://formspree.io/f/xxxx`) írd a `config.js` `formEndpoint` mezőjébe.
 
 ## Közzététel
-A Vercel-projekt ehhez a tárolóhoz kötve minden `main` ágra küldött változást automatikusan kitesz az élő oldalra.
+A Vercel-projekt (proton-hangstudio) ebből a tárolóból telepít. Ha a Vercelben a projekt Settings → Git oldalán ez a tároló van bekötve, minden `main` ágra küldött változás automatikusan kikerül az élő oldalra.
